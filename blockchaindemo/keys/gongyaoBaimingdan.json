@@ -1,0 +1,30 @@
+{
+  "gongyingshang": {
+    "juese": "gongyingshang",
+    "mingcheng": "海外供应商",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAy3PGtFCp0U5SjHHXMLISei02oVf4/OCalE8kNOxge+0=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "chuchang_beian",
+      "haiwai_fahuo"
+    ]
+  },
+  "wuliu": {
+    "juese": "wuliu",
+    "mingcheng": "保税物流仓",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA5pWjen0AfagzHqPtaKpquExxaAfXPB42catbJe3A8b0=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "haiyun_yunshu",
+      "baoshui_ruku",
+      "wenkong_xunjian"
+    ]
+  },
+  "haiguan": {
+    "juese": "haiguan",
+    "mingcheng": "自贸港海关",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA02tOwu5YuNPBs9tgbTY8Kikg61c/RQoEbEkehjz1wHY=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "baoguan_heyan",
+      "haiguan_fangxing"
+    ]
+  }
+}
